@@ -14,7 +14,7 @@
    <string>Form</string>
   </property>
   <layout class="QGridLayout" name="gridLayout_2">
-   <item row="3" column="5">
+   <item row="3" column="4">
     <spacer name="horizontalSpacer">
      <property name="orientation">
       <enum>Qt::Horizontal</enum>
@@ -44,13 +44,6 @@
     <widget class="QLabel" name="label_3">
      <property name="text">
       <string>本地ip：</string>
-     </property>
-    </widget>
-   </item>
-   <item row="3" column="3">
-    <widget class="QPushButton" name="pushButton_3">
-     <property name="text">
-      <string>PushButton</string>
      </property>
     </widget>
    </item>
@@ -119,20 +112,6 @@
      </layout>
     </widget>
    </item>
-   <item row="1" column="3">
-    <widget class="QPushButton" name="pushButton_5">
-     <property name="text">
-      <string>PushButton</string>
-     </property>
-    </widget>
-   </item>
-   <item row="2" column="3">
-    <widget class="QPushButton" name="pushButton_4">
-     <property name="text">
-      <string>PushButton</string>
-     </property>
-    </widget>
-   </item>
    <item row="3" column="2">
     <widget class="QComboBox" name="cb_ip"/>
    </item>
@@ -157,10 +136,10 @@
      </property>
     </widget>
    </item>
-   <item row="3" column="4">
-    <widget class="QRadioButton" name="radioButton">
+   <item row="3" column="3">
+    <widget class="QCheckBox" name="checkBox">
      <property name="text">
-      <string>RadioButton</string>
+      <string>CheckBox</string>
      </property>
     </widget>
    </item>
